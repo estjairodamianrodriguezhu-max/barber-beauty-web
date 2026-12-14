@@ -1,0 +1,2 @@
+# BARBER & BEAUTY WEB
+Independent Flask prototype. Local: install requirements, set ADMIN_PASSWORD and run python app.py. Render: build `pip install -r requirements.txt`, start `gunicorn --workers 1 --bind 0.0.0.0:$PORT app:app`. Configure ADMIN_PASSWORD and SECRET_KEY as private environment variables. SQLite requires persistent storage via DB_PATH for durable data. Free ephemeral storage is demo only. Do not use real client data before security review.
